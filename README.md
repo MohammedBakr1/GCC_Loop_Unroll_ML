@@ -35,7 +35,7 @@ majority-class sample. Full analysis in the paper.
 ## Repository Contents
 
 ```
-run_full_experiment.py    # End-to-end pipeline: dataset generation,
+run_full_experiment_v2.py    # End-to-end pipeline: dataset generation,
                            # empirical measurement, feature extraction,
                            # model training (with class_weight ablation),
                            # and RESULTS.md report generation
