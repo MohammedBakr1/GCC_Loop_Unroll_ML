@@ -1,0 +1,10 @@
+name,time_base_ms,time_unroll_ms,speedup,label,has_loop,instruction_count,has_function_call,has_memory_access,phi_count,num_basic_blocks
+fixed_small_loop_4,4.06507,4.05182,0.00326,0,0,0,0,0,0,1
+fixed_small_loop_8,4.64631,4.20221,0.09558,1,0,0,0,0,0,1
+string_length_like,6.58431,4.08151,0.38012,1,0,0,0,0,0,3
+fixed_loop_2,4.13041,4.08213,0.01169,0,0,0,0,0,0,1
+fixed_loop_3,4.12201,4.03583,0.02091,1,0,0,0,0,0,1
+fixed_loop_6,4.31145,4.06771,0.05654,1,0,0,0,0,0,1
+fixed_loop_10,4.10615,4.04212,0.01559,0,0,0,0,0,0,1
+fixed_loop_12,4.14863,4.07768,0.0171,0,0,0,0,0,0,1
+fixed_float_8,5.81648,5.83774,-0.00366,0,0,0,0,0,0,1

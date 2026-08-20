@@ -1,0 +1,36 @@
+
+;; Function fixed_float_8 (fixed_float_8, funcdef_no=0, decl_uid=2959, cgraph_uid=1, symbol_order=0)
+
+float fixed_float_8 (float * arr)
+{
+  float stmp_sum_10.8;
+  vector(4) float vect__5.7;
+  vector(4) float vect__4.6;
+  float sum;
+
+  <bb 2> [local count: 119292721]:
+  vect__4.6_2 = MEM <vector(4) float> [(float *)arr_9(D)];
+  vect__5.7_3 = vect__4.6_2 * vect__4.6_2;
+  stmp_sum_10.8_4 = BIT_FIELD_REF <vect__5.7_3, 32, 0>;
+  stmp_sum_10.8_5 = stmp_sum_10.8_4 + 0.0;
+  stmp_sum_10.8_11 = BIT_FIELD_REF <vect__5.7_3, 32, 32>;
+  stmp_sum_10.8_15 = stmp_sum_10.8_5 + stmp_sum_10.8_11;
+  stmp_sum_10.8_12 = BIT_FIELD_REF <vect__5.7_3, 32, 64>;
+  stmp_sum_10.8_13 = stmp_sum_10.8_12 + stmp_sum_10.8_15;
+  stmp_sum_10.8_31 = BIT_FIELD_REF <vect__5.7_3, 32, 96>;
+  sum_32 = stmp_sum_10.8_13 + stmp_sum_10.8_31;
+  vect__4.6_19 = MEM <vector(4) float> [(float *)arr_9(D) + 16B];
+  vect__5.7_20 = vect__4.6_19 * vect__4.6_19;
+  stmp_sum_10.8_21 = BIT_FIELD_REF <vect__5.7_20, 32, 0>;
+  stmp_sum_10.8_22 = stmp_sum_10.8_21 + sum_32;
+  stmp_sum_10.8_23 = BIT_FIELD_REF <vect__5.7_20, 32, 32>;
+  stmp_sum_10.8_24 = stmp_sum_10.8_22 + stmp_sum_10.8_23;
+  stmp_sum_10.8_25 = BIT_FIELD_REF <vect__5.7_20, 32, 64>;
+  stmp_sum_10.8_26 = stmp_sum_10.8_24 + stmp_sum_10.8_25;
+  stmp_sum_10.8_27 = BIT_FIELD_REF <vect__5.7_20, 32, 96>;
+  sum_10 = stmp_sum_10.8_26 + stmp_sum_10.8_27;
+  return sum_10;
+
+}
+
+

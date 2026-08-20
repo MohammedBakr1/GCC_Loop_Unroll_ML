@@ -1,0 +1,73 @@
+
+;; Function large_body_loop (large_body_loop, funcdef_no=0, decl_uid=2960, cgraph_uid=1, symbol_order=0)
+
+Removing basic block 7
+Removing basic block 8
+int large_body_loop (int * arr, int n)
+{
+  unsigned long ivtmp.7;
+  int d;
+  int c;
+  int b;
+  int a;
+  int _4;
+  int _5;
+  int _6;
+  int _7;
+  int _8;
+  unsigned long _52;
+  unsigned long _54;
+  unsigned long _55;
+  void * _56;
+  int _58;
+  int _60;
+  int _62;
+  int prephitmp_63;
+
+  <bb 2> [local count: 118111600]:
+  if (n_16(D) > 0)
+    goto <bb 3>; [89.00%]
+  else
+    goto <bb 6>; [11.00%]
+
+  <bb 3> [local count: 105119324]:
+  ivtmp.7_48 = (unsigned long) arr_19(D);
+  _55 = (unsigned long) n_16(D);
+  _54 = _55 * 4;
+  _52 = ivtmp.7_48 + _54;
+
+  <bb 4> [local count: 955630224]:
+  # a_32 = PHI <a_24(4), 0(3)>
+  # b_34 = PHI <b_25(4), 0(3)>
+  # c_36 = PHI <c_22(4), 0(3)>
+  # ivtmp.7_46 = PHI <ivtmp.7_47(4), ivtmp.7_48(3)>
+  _56 = (void *) ivtmp.7_46;
+  _4 = MEM[(int *)_56];
+  a_20 = _4 + a_32;
+  _5 = _4 * 2;
+  b_21 = _5 + b_34;
+  _7 = _4 * _4;
+  c_22 = _7 + c_36;
+  a_24 = a_20 % 97;
+  b_25 = b_21 ^ c_22;
+  ivtmp.7_47 = ivtmp.7_46 + 4;
+  if (ivtmp.7_47 != _52)
+    goto <bb 4>; [89.00%]
+  else
+    goto <bb 5>; [11.00%]
+
+  <bb 5> [local count: 105119324]:
+  _8 = a_20 + b_21;
+  d_23 = _8 - c_22;
+  _6 = MIN_EXPR <d_23, 1000>;
+  _58 = a_24 + b_25;
+  _60 = c_22 + _58;
+  _62 = _6 + _60;
+
+  <bb 6> [local count: 118111600]:
+  # prephitmp_63 = PHI <_62(5), 0(2)>
+  return prephitmp_63;
+
+}
+
+

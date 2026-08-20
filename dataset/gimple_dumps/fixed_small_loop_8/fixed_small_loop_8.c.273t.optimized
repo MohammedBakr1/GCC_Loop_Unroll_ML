@@ -1,0 +1,26 @@
+
+;; Function fixed_small_loop_8 (fixed_small_loop_8, funcdef_no=0, decl_uid=2959, cgraph_uid=1, symbol_order=0)
+
+int fixed_small_loop_8 (int * arr)
+{
+  vector(4) unsigned int vect_sum_10.10;
+  vector(4) int vect_sum_10.9;
+  vector(4) int vect__5.7;
+  vector(4) int vect__4.6;
+  int _27;
+
+  <bb 2> [local count: 119292721]:
+  vect__4.6_1 = MEM <vector(4) int> [(int *)arr_9(D)];
+  vect__5.7_2 = vect__4.6_1 * { 2, 2, 2, 2 };
+  vect_sum_10.10_3 = VIEW_CONVERT_EXPR<vector(4) unsigned int>(vect__5.7_2);
+  vect__4.6_19 = MEM <vector(4) int> [(int *)arr_9(D) + 16B];
+  vect__5.7_20 = vect__4.6_19 * { 2, 2, 2, 2 };
+  vect_sum_10.10_22 = VIEW_CONVERT_EXPR<vector(4) unsigned int>(vect__5.7_20);
+  vect_sum_10.10_24 = vect_sum_10.10_3 + vect_sum_10.10_22;
+  vect_sum_10.9_25 = VIEW_CONVERT_EXPR<vector(4) int>(vect_sum_10.10_24);
+  _27 = .REDUC_PLUS (vect_sum_10.9_25); [tail call]
+  return _27;
+
+}
+
+

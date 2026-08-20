@@ -1,0 +1,47 @@
+
+;; Function fixed_loop_32 (fixed_loop_32, funcdef_no=0, decl_uid=2959, cgraph_uid=1, symbol_order=0)
+
+Removing basic block 5
+int fixed_loop_32 (int * arr)
+{
+  unsigned long ivtmp.16;
+  vector(4) unsigned int vect_sum_10.11;
+  vector(4) int vect_sum_10.10;
+  vector(4) int vect_sum_14.9;
+  vector(4) int vect__5.8;
+  vector(4) int vect_vec_iv_.7;
+  vector(4) int vect__4.6;
+  void * _1;
+  unsigned long _3;
+  vector(4) int _21;
+  int _29;
+
+  <bb 2> [local count: 32534376]:
+  ivtmp.16_14 = (unsigned long) arr_9(D);
+  _3 = ivtmp.16_14 + 128;
+
+  <bb 3> [local count: 260275007]:
+  # vect_vec_iv_.7_20 = PHI <_21(3), { 0, 1, 2, 3 }(2)>
+  # vect_sum_14.9_23 = PHI <vect_sum_10.10_27(3), { 0, 0, 0, 0 }(2)>
+  # ivtmp.16_15 = PHI <ivtmp.16_16(3), ivtmp.16_14(2)>
+  _1 = (void *) ivtmp.16_15;
+  vect__4.6_19 = MEM <vector(4) int> [(int *)_1];
+  vect__5.8_22 = vect__4.6_19 + vect_vec_iv_.7_20;
+  vect_sum_10.11_24 = VIEW_CONVERT_EXPR<vector(4) unsigned int>(vect__5.8_22);
+  vect_sum_10.11_25 = VIEW_CONVERT_EXPR<vector(4) unsigned int>(vect_sum_14.9_23);
+  vect_sum_10.11_26 = vect_sum_10.11_24 + vect_sum_10.11_25;
+  vect_sum_10.10_27 = VIEW_CONVERT_EXPR<vector(4) int>(vect_sum_10.11_26);
+  _21 = vect_vec_iv_.7_20 + { 4, 4, 4, 4 };
+  ivtmp.16_16 = ivtmp.16_15 + 16;
+  if (_3 != ivtmp.16_16)
+    goto <bb 3>; [87.50%]
+  else
+    goto <bb 4>; [12.50%]
+
+  <bb 4> [local count: 32534376]:
+  _29 = .REDUC_PLUS (vect_sum_10.10_27); [tail call]
+  return _29;
+
+}
+
+

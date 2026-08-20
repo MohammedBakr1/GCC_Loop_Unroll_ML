@@ -1,0 +1,30 @@
+
+;; Function fixed_compute_16 (fixed_compute_16, funcdef_no=0, decl_uid=2959, cgraph_uid=1, symbol_order=0)
+
+Removing basic block 5
+long int fixed_compute_16 (long int start)
+{
+  long int acc;
+  long int _1;
+  unsigned int ivtmp_2;
+  unsigned int ivtmp_3;
+
+  <bb 2> [local count: 63136016]:
+
+  <bb 3> [local count: 1010605808]:
+  # acc_10 = PHI <acc_6(3), start_4(D)(2)>
+  # ivtmp_3 = PHI <ivtmp_2(3), 16(2)>
+  _1 = acc_10 * 3;
+  acc_6 = _1 + 1;
+  ivtmp_2 = ivtmp_3 + 4294967295;
+  if (ivtmp_2 != 0)
+    goto <bb 3>; [93.75%]
+  else
+    goto <bb 4>; [6.25%]
+
+  <bb 4> [local count: 63136016]:
+  return acc_6;
+
+}
+
+

@@ -1,0 +1,16 @@
+
+;; Function fixed_small_loop_4 (fixed_small_loop_4, funcdef_no=0, decl_uid=2959, cgraph_uid=1, symbol_order=0)
+
+int fixed_small_loop_4 (int * arr)
+{
+  vector(4) int vect__4.6;
+  int _25;
+
+  <bb 2> [local count: 214748368]:
+  vect__4.6_18 = MEM <vector(4) int> [(int *)arr_8(D)];
+  _25 = .REDUC_PLUS (vect__4.6_18); [tail call]
+  return _25;
+
+}
+
+

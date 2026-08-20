@@ -1,0 +1,43 @@
+
+;; Function nested_fixed_small (nested_fixed_small, funcdef_no=0, decl_uid=2959, cgraph_uid=1, symbol_order=0)
+
+Removing basic block 5
+int nested_fixed_small (int * matrix)
+{
+  unsigned long ivtmp.20;
+  vector(4) int vect__6.7;
+  int sum;
+  void * _36;
+  unsigned long _38;
+  int _40;
+  unsigned int _41;
+  unsigned int _42;
+  unsigned int _43;
+  int _44;
+
+  <bb 2> [local count: 53687093]:
+  ivtmp.20_45 = (unsigned long) matrix_13(D);
+  _38 = ivtmp.20_45 + 64;
+
+  <bb 3> [local count: 214748368]:
+  # sum_23 = PHI <_44(3), 0(2)>
+  # ivtmp.20_34 = PHI <ivtmp.20_31(3), ivtmp.20_45(2)>
+  _36 = (void *) ivtmp.20_34;
+  vect__6.7_33 = MEM <vector(4) int> [(int *)_36];
+  _40 = .REDUC_PLUS (vect__6.7_33);
+  _41 = (unsigned int) sum_23;
+  _42 = (unsigned int) _40;
+  _43 = _41 + _42;
+  _44 = (int) _43;
+  ivtmp.20_31 = ivtmp.20_34 + 16;
+  if (ivtmp.20_31 != _38)
+    goto <bb 3>; [75.00%]
+  else
+    goto <bb 4>; [25.00%]
+
+  <bb 4> [local count: 53687093]:
+  return _44;
+
+}
+
+

@@ -1,0 +1,57 @@
+
+;; Function count_positive (count_positive, funcdef_no=0, decl_uid=2960, cgraph_uid=1, symbol_order=0)
+
+Removing basic block 8
+Removing basic block 9
+Removing basic block 10
+Removing basic block 11
+int count_positive (int * arr, int n)
+{
+  unsigned long ivtmp.8;
+  int c;
+  void * _1;
+  unsigned long _2;
+  unsigned long _3;
+  unsigned long _7;
+  int _23;
+
+  <bb 2> [local count: 118111598]:
+  if (n_8(D) > 0)
+    goto <bb 3>; [89.00%]
+  else
+    goto <bb 7>; [11.00%]
+
+  <bb 3> [local count: 105119322]:
+  ivtmp.8_15 = (unsigned long) arr_10(D);
+  _2 = (unsigned long) n_8(D);
+  _3 = _2 * 4;
+  _7 = _3 + ivtmp.8_15;
+
+  <bb 4> [local count: 955630224]:
+  # c_18 = PHI <0(3), c_25(6)>
+  # ivtmp.8_14 = PHI <ivtmp.8_15(3), ivtmp.8_17(6)>
+  _1 = (void *) ivtmp.8_14;
+  _23 = MEM[(int *)_1];
+  if (_23 > 0)
+    goto <bb 5>; [59.00%]
+  else
+    goto <bb 6>; [41.00%]
+
+  <bb 5> [local count: 563821836]:
+  c_24 = c_18 + 1;
+
+  <bb 6> [local count: 955630226]:
+  # c_25 = PHI <c_18(4), c_24(5)>
+  ivtmp.8_17 = ivtmp.8_14 + 4;
+  if (_7 != ivtmp.8_17)
+    goto <bb 4>; [89.00%]
+  else
+    goto <bb 7>; [11.00%]
+
+  <bb 7> [local count: 118111600]:
+  # c_16 = PHI <c_25(6), 0(2)>
+  return c_16;
+
+}
+
+
